@@ -1,0 +1,89 @@
+{
+  "name": "SMA-Endpoint-Directory",
+  "version": "",
+  "description": "Directories of State Medicaid Agency (SMA) Provider Directories and SMA interoperability API endpoints (Provider Directory and Patient Access APIs).",
+  "longDescription": "This repository publishes the CMS State Medicaid Agency (SMA) directories. The SMA Provider Directory indexes the provider directories that state Medicaid agencies publish under Section 5006 of the 21st Century Cures Act and Section 5123 of the Consolidated Appropriations Act, 2023. The SMA Endpoint Directory lists the electronic endpoints for Medicaid Fee-For-Service Provider Directory and Patient Access APIs required by the CMS Interoperability and Patient Access Final Rule (CMS-9115-F), including connection details, authentication and security requirements, and supported transactions. It follows the CARIN Alliance FHIR endpoint directory framework and is published as CSV and Excel files.",
+  "status": "Production",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "None",
+        "URL": ""
+      }
+    ],
+    "usageType": [
+      "openSource"
+    ],
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/SMA-Endpoint-Directory",
+  "repositoryHost": "github.com/Enterprise-CMCS",
+  "repositoryVisibility": "public",
+  "homepageURL": "",
+  "downloadURL": "https://github.com/Enterprise-CMCS/SMA-Endpoint-Directory/blob/main/SMAEndpointDirectory.csv",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 50,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [
+    "web"
+  ],
+  "categories": [
+    "knowledge-management"
+  ],
+  "softwareType": "standalone/other",
+  "languages": [],
+  "maintenance": "contract",
+  "contractNumber": [
+    "75FCMC23D0004"
+  ],
+  "SBOM": "None",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2025-07-14T17:48:57Z",
+    "lastModified": "2026-10-05T17:01:59Z",
+    "metadataLastUpdated": "2026-12-11T20:40:00Z"
+  },
+  "tags": [
+    "medicaid",
+    "interoperability",
+    "fhir",
+    "endpoint-directory",
+    "provider-directory",
+    "patient-access-api",
+    "cms-9115-f",
+    "mita"
+  ],
+  "contact": {
+    "email": "SMAEndpointDirectory@cms.hhs.gov",
+    "name": "SMA Endpoint Directory Team"
+  },
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/SMA-Endpoint-Directory/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "data",
+  "userInput": false,
+  "fismaLevel": "low",
+  "group": "CMS/CMCS",
+  "projects": [
+    "MITA",
+    "interoperability"
+  ],
+  "systems": [],
+  "subsetInHealthcare": [
+    "medicaid",
+    "operational"
+  ],
+  "userType": [
+    "government",
+    "beneficiaries"
+  ],
+  "maturityModelTier": 1
+}
